@@ -27,19 +27,3 @@ Additional GUI features
 - Skip items: in the GUI you can now enter a comma-separated list or ranges of playlist indices to skip, e.g. `1-3,5`.
 - Improved UI: darker theme, multiline log, progress bar, and Stop button.
 This repository now includes two web UI options:
-
-- Flask app: run `web_app.py` (single-file Flask example).
-- Django site: run the Django project under `downloader_site`.
-
-Django quick start
-
-```powershell
-python -m pip install -r requirements.txt
-cd downloader_site
-python manage.py migrate
-python manage.py runserver
-```
-
-Open http://127.0.0.1:8000/ and submit a playlist URL. Downloads are saved to the `downloads/` folder.
-
-Notes: running downloads on a public server may expose copyrighted content; use responsibly.
